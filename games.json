@@ -26783,6 +26783,20 @@
   },
   {
     "league": "NBA",
+    "title": "Atlanta Hawks vs Indiana Pacers",
+    "timestamp": "2026-12-03T01:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png"
+  },
+  {
+    "league": "NBA",
+    "title": "San Antonio Spurs vs Toronto Raptors",
+    "timestamp": "2026-12-03T01:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png"
+  },
+  {
+    "league": "NBA",
     "title": "Phoenix Suns vs Sacramento Kings",
     "timestamp": "2026-12-03T02:00:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
@@ -26845,13 +26859,6 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/ssytwt1421792535.png"
   },
   {
-    "league": "NBA",
-    "title": "Atlanta Hawks vs Indiana Pacers",
-    "timestamp": "2026-12-04T00:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/7o1noy1778226315.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png"
-  },
-  {
     "league": "NHL",
     "title": "Philadelphia Flyers vs New York Islanders",
     "timestamp": "2026-12-04T00:30:00",
@@ -26892,13 +26899,6 @@
     "timestamp": "2026-12-04T01:00:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png"
-  },
-  {
-    "league": "NBA",
-    "title": "San Antonio Spurs vs Toronto Raptors",
-    "timestamp": "2026-12-04T01:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/yc5qfx1781459158.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png"
   },
   {
     "league": "NFL",
@@ -27174,6 +27174,13 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/yui7871546193006.png"
   },
   {
+    "league": "NBA",
+    "title": "Houston Rockets vs Phoenix Suns",
+    "timestamp": "2026-12-06T20:30:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png"
+  },
+  {
     "league": "NFL",
     "title": "Denver Broncos vs Miami Dolphins",
     "timestamp": "2026-12-06T21:05:00",
@@ -27209,6 +27216,27 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/twqyvy1422052908.png"
   },
   {
+    "league": "NBA",
+    "title": "Utah Jazz vs Milwaukee Bucks",
+    "timestamp": "2026-12-06T22:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Cleveland Cavaliers vs Orlando Magic",
+    "timestamp": "2026-12-06T23:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png"
+  },
+  {
+    "league": "NBA",
+    "title": "New York Knicks vs Washington Wizards",
+    "timestamp": "2026-12-06T23:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png"
+  },
+  {
     "league": "NHL",
     "title": "Montreal Canadiens vs Ottawa Senators",
     "timestamp": "2026-12-07T00:00:00",
@@ -27221,6 +27249,20 @@
     "timestamp": "2026-12-07T00:00:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/tuwyvr1422041801.png",
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/uxxsyw1421618428.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Minnesota Timberwolves vs Los Angeles Clippers",
+    "timestamp": "2026-12-07T00:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Oklahoma City Thunder vs Los Angeles Lakers",
+    "timestamp": "2026-12-07T00:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png"
   },
   {
     "league": "NHL",
@@ -27244,6 +27286,13 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/o71ce41784719551.png"
   },
   {
+    "league": "NBA",
+    "title": "Denver Nuggets vs Sacramento Kings",
+    "timestamp": "2026-12-07T02:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png"
+  },
+  {
     "league": "NHL",
     "title": "New York Islanders vs Colorado Avalanche",
     "timestamp": "2026-12-07T18:00:00",
@@ -27263,6 +27312,34 @@
     "timestamp": "2026-12-08T00:00:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/swysut1421791822.png",
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/ssytwt1421792535.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Indiana Pacers vs Miami Heat",
+    "timestamp": "2026-12-08T00:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Toronto Raptors vs Charlotte Hornets",
+    "timestamp": "2026-12-08T00:30:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Chicago Bulls vs Brooklyn Nets",
+    "timestamp": "2026-12-08T01:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png"
+  },
+  {
+    "league": "NBA",
+    "title": "New Orleans Pelicans vs Golden State Warriors",
+    "timestamp": "2026-12-08T01:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png"
   },
   {
     "league": "NFL",
@@ -27426,6 +27503,48 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/tuwyvr1422041801.png"
   },
   {
+    "league": "NBA",
+    "title": "Charlotte Hornets vs New York Knicks",
+    "timestamp": "2026-12-11T00:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xqtvvp1422380623.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/4k8obt1778226764.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Orlando Magic vs Chicago Bulls",
+    "timestamp": "2026-12-11T00:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/ehq8l31778197349.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Washington Wizards vs Indiana Pacers",
+    "timestamp": "2026-12-11T00:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/dxac7a1778227278.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/y3lutb1778226511.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Brooklyn Nets vs New Orleans Pelicans",
+    "timestamp": "2026-12-11T00:30:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/xoxjsr1778226698.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Miami Heat vs Cleveland Cavaliers",
+    "timestamp": "2026-12-11T00:30:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Milwaukee Bucks vs Toronto Raptors",
+    "timestamp": "2026-12-11T01:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png"
+  },
+  {
     "league": "NFL",
     "title": "New England Patriots vs Minnesota Vikings",
     "timestamp": "2026-12-11T01:15:00",
@@ -27447,11 +27566,46 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/dgi8dy1794428378.png"
   },
   {
+    "league": "NBA",
+    "title": "Phoenix Suns vs Oklahoma City Thunder",
+    "timestamp": "2026-12-11T02:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xfyknc1778198971.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png"
+  },
+  {
     "league": "NHL",
     "title": "Seattle Kraken vs Washington Capitals",
     "timestamp": "2026-12-11T02:30:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/zsx49m1595775836.png",
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/99ca9a1638974052.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Sacramento Kings vs Minnesota Timberwolves",
+    "timestamp": "2026-12-11T03:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/epenxg1781034811.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Los Angeles Lakers vs Utah Jazz",
+    "timestamp": "2026-12-11T03:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/d8uoxw1714254511.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Golden State Warriors vs Denver Nuggets",
+    "timestamp": "2026-12-11T03:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/s8ch7m1778197814.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Los Angeles Clippers vs Houston Rockets",
+    "timestamp": "2026-12-11T03:30:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/azoktf1780729261.png"
   },
   {
     "league": "NHL",
