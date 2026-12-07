@@ -27525,6 +27525,13 @@
   },
   {
     "league": "NBA",
+    "title": "Philadelphia 76ers vs Detroit Pistons",
+    "timestamp": "2026-12-11T00:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/j6rlbi1778226857.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/lg7qrc1621594751.png"
+  },
+  {
+    "league": "NBA",
     "title": "Brooklyn Nets vs New Orleans Pelicans",
     "timestamp": "2026-12-11T00:30:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/hkafe61739948361.png",
@@ -27543,6 +27550,13 @@
     "timestamp": "2026-12-11T01:00:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/olhug01621594702.png",
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Dallas Mavericks vs Portland Trail Blazers",
+    "timestamp": "2026-12-11T01:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/s5dx7c1778197536.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png"
   },
   {
     "league": "NFL",
