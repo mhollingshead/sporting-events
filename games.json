@@ -28484,10 +28484,10 @@
   },
   {
     "league": "NBA",
-    "title": "Miami Heat vs Los Angeles Clippers",
+    "title": "Toronto Raptors vs Golden State Warriors",
     "timestamp": "2026-12-19T00:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png"
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png"
   },
   {
     "league": "NHL",
@@ -28518,18 +28518,18 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/pch9ct1778195828.png"
   },
   {
-    "league": "NBA",
-    "title": "Toronto Raptors vs Golden State Warriors",
-    "timestamp": "2026-12-19T00:30:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/lct96a1778227205.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png"
-  },
-  {
     "league": "NHL",
     "title": "Minnesota Wild vs Anaheim Ducks",
     "timestamp": "2026-12-19T01:00:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/swtsxs1422042685.png",
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/1d465t1719573796.png"
+  },
+  {
+    "league": "NBA",
+    "title": "Miami Heat vs Los Angeles Clippers",
+    "timestamp": "2026-12-19T01:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/3gtb8s1719303125.png"
   },
   {
     "league": "NBA",
