@@ -11389,13 +11389,6 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/dgi8dy1794428378.png"
   },
   {
-    "league": "NHL",
-    "title": "Winnipeg Jets vs Dallas Stars",
-    "timestamp": "2026-12-20T00:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/bwn9hr1547233611.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/qrvywq1422042125.png"
-  },
-  {
     "league": "NBA",
     "title": "Atlanta Hawks vs Orlando Magic",
     "timestamp": "2026-12-20T00:00:00",
@@ -11572,17 +11565,17 @@
   },
   {
     "league": "NHL",
-    "title": "Winnipeg Jets vs Dallas Stars",
-    "timestamp": "2026-12-20T22:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/bwn9hr1547233611.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/qrvywq1422042125.png"
-  },
-  {
-    "league": "NHL",
     "title": "Detroit Red Wings vs Tampa Bay Lightning",
     "timestamp": "2026-12-20T22:00:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/1c24ow1546544080.png",
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/swysut1421791822.png"
+  },
+  {
+    "league": "NHL",
+    "title": "Winnipeg Jets vs Dallas Stars",
+    "timestamp": "2026-12-20T22:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/bwn9hr1547233611.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/qrvywq1422042125.png"
   },
   {
     "league": "NHL",
@@ -14575,17 +14568,17 @@
   },
   {
     "league": "NBA",
-    "title": "Portland Trail Blazers vs Orlando Magic",
+    "title": "Golden State Warriors vs Sacramento Kings",
     "timestamp": "2027-01-13T03:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png"
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png"
   },
   {
     "league": "NBA",
-    "title": "Golden State Warriors vs Sacramento Kings",
+    "title": "Portland Trail Blazers vs Orlando Magic",
     "timestamp": "2027-01-13T04:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xokycb1778197905.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/k2buwo1778227426.png"
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/umehtv1778226952.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/j0mpu81778198371.png"
   },
   {
     "league": "NHL",
