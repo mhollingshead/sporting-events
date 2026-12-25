@@ -13125,6 +13125,13 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/uxxsyw1421618428.png"
   },
   {
+    "league": "NFL",
+    "title": "Jacksonville Jaguars vs Washington Commanders",
+    "timestamp": "2027-01-02T21:30:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/0mrsd41546427902.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/rn0c7v1643826119.png"
+  },
+  {
     "league": "NBA",
     "title": "Denver Nuggets vs New York Knicks",
     "timestamp": "2027-01-02T22:00:00",
@@ -13195,34 +13202,6 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/b9tye31778226616.png"
   },
   {
-    "league": "NFL",
-    "title": "New England Patriots vs Denver Broncos",
-    "timestamp": "2027-01-03T00:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xtwxyt1421431860.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/zy3m9v1784718707.png"
-  },
-  {
-    "league": "NFL",
-    "title": "Los Angeles Chargers vs Kansas City Chiefs",
-    "timestamp": "2027-01-03T00:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/wmi40u1784721460.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/n58gp51784720929.png"
-  },
-  {
-    "league": "NFL",
-    "title": "Tampa Bay Buccaneers vs Los Angeles Rams",
-    "timestamp": "2027-01-03T00:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/2dfpdl1537820969.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/ojw15x1784721865.png"
-  },
-  {
-    "league": "NFL",
-    "title": "Jacksonville Jaguars vs Washington Commanders",
-    "timestamp": "2027-01-03T00:00:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/0mrsd41546427902.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/rn0c7v1643826119.png"
-  },
-  {
     "league": "NBA",
     "title": "Atlanta Hawks vs Dallas Mavericks",
     "timestamp": "2027-01-03T00:30:00",
@@ -13249,6 +13228,13 @@
     "timestamp": "2027-01-03T01:00:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/bkhj5p1778199006.png",
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/trct8w1778198868.png"
+  },
+  {
+    "league": "NFL",
+    "title": "Los Angeles Chargers vs Kansas City Chiefs",
+    "timestamp": "2027-01-03T01:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/wmi40u1784721460.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/n58gp51784720929.png"
   },
   {
     "league": "NBA",
@@ -13363,6 +13349,13 @@
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/1t84c51784752684.png"
   },
   {
+    "league": "NFL",
+    "title": "Tampa Bay Buccaneers vs Los Angeles Rams",
+    "timestamp": "2027-01-03T18:00:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/2dfpdl1537820969.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/ojw15x1784721865.png"
+  },
+  {
     "league": "NHL",
     "title": "Pittsburgh Penguins vs Edmonton Oilers",
     "timestamp": "2027-01-03T20:00:00",
@@ -13382,6 +13375,13 @@
     "timestamp": "2027-01-03T21:25:00",
     "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/0m51zd1784716955.png",
     "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/lgsgkr1546168257.png"
+  },
+  {
+    "league": "NFL",
+    "title": "San Francisco 49ers vs Philadelphia Eagles",
+    "timestamp": "2027-01-03T21:25:00",
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/bqbtg61539537328.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/pnpybf1515852421.png"
   },
   {
     "league": "NBA",
@@ -13469,10 +13469,10 @@
   },
   {
     "league": "NFL",
-    "title": "San Francisco 49ers vs Philadelphia Eagles",
+    "title": "New England Patriots vs Denver Broncos",
     "timestamp": "2027-01-04T01:20:00",
-    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/bqbtg61539537328.png",
-    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/pnpybf1515852421.png"
+    "homeBadge": "https://r2.thesportsdb.com/images/media/team/badge/xtwxyt1421431860.png",
+    "awayBadge": "https://r2.thesportsdb.com/images/media/team/badge/zy3m9v1784718707.png"
   },
   {
     "league": "NBA",
